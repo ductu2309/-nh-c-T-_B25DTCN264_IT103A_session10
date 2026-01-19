@@ -1,0 +1,33 @@
+body{
+    background-color: gblue;
+}
+
+@media screen and (max-width:480px) {
+    body{
+        background-color: blue;
+    }
+    .heading-1{
+        background-color: aqua;
+    }
+    
+}
+
+@media screen and (min-width: 481px){
+    body{
+        background-color: goldenrod;
+    }
+    .heading-1{
+        background-color: brown;
+    }
+}
+
+
+@media screen and (min-width:1280px){
+    body{
+        background-color: blueviolet;
+    }
+    .heading-1{
+        background-color: white;
+    }
+    
+}

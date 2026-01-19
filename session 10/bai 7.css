@@ -1,0 +1,114 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #F8F5F0;
+    font-family: sans-serif;
+    text-align: center;
+}
+.header{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100vw;
+}
+.header img{
+    width: 100%;
+    height: 600px;
+    filter: brightness(0.5);
+}
+.tieude{
+    position: absolute;
+    color: white;
+}
+.tieude p{
+    margin: 20px;
+}
+.container{
+    max-width: 1400px;
+    height: 750px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 0 260px;
+}
+.list-container{
+    position: relative;
+    margin: 30px 15px;
+}
+.list-container img{
+    width: 300px;
+    height: 300px;
+    border-radius: 15px;
+}
+.info-container{
+    position: absolute;
+    width: 300;
+    height: 133;
+    top: 190px;
+    left: 30px;
+    line-height: 20px;
+    color: rgb(240, 16, 102);
+    text-align: center;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    flex-direction: column;
+    padding: 15px;
+}
+.info-container p{
+    margin-top: 15px;
+}
+.booking{
+    background-color:rgba(139, 0, 0, 1) ;
+    width: 100%;
+    height: 350px;
+}
+.booking h1{
+    color: white;
+    padding: 30px;
+}
+.booking p{
+    color: white;
+}
+.datban{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    margin: 10px 460px 143px ;
+}
+.input{
+    width: 300px;
+    height: 30px;
+    border-radius: 10px;
+    border: 0;
+    margin:10px 10px;
+
+}
+.button{
+    width: 310px;
+    height: 53px;
+    top: 348.89px;
+    left: 809.03px;
+    border: 0;
+    opacity: 1;
+    border-radius: 50px;
+    margin: 20px;
+}
+.footer{
+    background-color: black;
+    color: white;
+    width: 100%;
+    height: 100px;
+    padding: 40px;
+}
